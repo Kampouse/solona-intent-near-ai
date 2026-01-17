@@ -1,0 +1,31 @@
+{
+  "name": "my-solana-app",
+  "version": "0.1.0",
+  "description": "A new Solana project",
+  "main": "index.js",
+  "scripts": {
+    "test": "anchor test",
+    "build": "anchor build",
+    "deploy": "anchor deploy"
+  },
+  "keywords": [
+    "solana",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.32.1",
+    "@solana/wallet-adapter-base": "^0.9.23",
+    "@solana/wallet-adapter-react": "^0.15.35",
+    "@solana/wallet-adapter-react-ui": "^0.9.34",
+    "@solana/wallet-adapter-wallets": "^0.19.26",
+    "@solana/web3.js": "^1.87.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "chai": "^4.3.8",
+    "mocha": "^10.2.0",
+    "typescript": "^5.2.2"
+  }
+}
